@@ -4,7 +4,7 @@ public class Cancion{
     public Cancion(){
 
     }
-    public Cancion(String song, artist, album, year){
+    public Cancion(String song, String artist, String album, String year){
         this.song = song;
         this.artist = artist;
         this.album = album;
@@ -12,7 +12,7 @@ public class Cancion{
     }
 
     public void mostrarInfo(){
-        System.out.println("NOMBRE: "+nombre);
+        System.out.println("NOMBRE: "+song);
         System.out.println("ARTISTA: "+artist);
         System.out.println("ALBUM: "+album);
         System.out.println("AÑO: "+year);
